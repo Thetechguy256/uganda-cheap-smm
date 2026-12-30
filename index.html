@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -6,19 +7,47 @@
   <title>Uganda Cheap SMM</title>
   <link rel="stylesheet" href="style.css">
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
   <header>
     <div class="brand">UGANDA <span>CHEAP SMM</span></div>
     <p>Grow your social media presence</p>
   </header>
+
   <main>
     <section class="welcome">
       <h1>Welcome 👋</h1>
       <p>Affordable social media promotion services in Uganda.</p>
     </section>
+
+    <section class="panel" id="authPanel">
+      <h2>Customer account</h2>
+      <p id="authMessage" role="status"></p>
+
+      <div id="authForms">
+        <label for="fullName">Full name (registration only)</label>
+        <input id="fullName" type="text" placeholder="Your full name">
+
+        <label for="email">Email address</label>
+        <input id="email" type="email" placeholder="you@example.com">
+
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="At least 8 characters">
+
+        <button id="signupBtn" type="button">Create account</button>
+        <button id="loginBtn" type="button">Log in</button>
+      </div>
+
+      <div id="accountInfo" hidden>
+        <p id="accountEmail"></p>
+        <button id="logoutBtn" type="button">Log out</button>
+      </div>
+    </section>
+
     <section class="panel">
       <h2>Place an order</h2>
+
       <label for="service">Choose a service</label>
       <select id="service">
         <option value="">Select a service</option>
@@ -30,17 +59,22 @@
         <option>YouTube views</option>
         <option>Facebook page likes</option>
       </select>
+
       <label for="link">Profile or post link</label>
       <input id="link" type="url" placeholder="https://..." autocomplete="url">
+
       <label for="quantity">Quantity</label>
       <input id="quantity" type="number" min="1" placeholder="Enter quantity">
-      <button id="orderBtn">Continue</button>
+
+      <button id="orderBtn" type="button">Continue</button>
       <p id="message" role="status"></p>
     </section>
+
     <section class="notice">
-      <strong>Important:</strong> This is the starter website interface. Orders, pricing, payments and delivery are not connected yet.
+      <strong>Important:</strong> Orders, payments and delivery will be connected in upcoming development stages.
     </section>
   </main>
+
   <footer>© <span id="year"></span> Uganda Cheap SMM</footer>
   <script src="app.js"></script>
 </body>
