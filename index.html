@@ -4,7 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Uganda Cheap SMM</title>
+  <meta name="theme-color" content="#101c36">
+  <title>Uganda Cheap SMM | Social Media Promotion</title>
   <link rel="stylesheet" href="style.css">
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -18,7 +19,7 @@
   <main>
     <section class="welcome">
       <h1>Welcome 👋</h1>
-      <p>Affordable social media promotion services in Uganda.</p>
+      <p>Affordable social media promotion services in Uganda and worldwide.</p>
     </section>
 
     <section class="panel" id="authPanel">
@@ -36,46 +37,103 @@
         <input id="password" type="password" placeholder="At least 8 characters">
 
         <button id="signupBtn" type="button">Create account</button>
-        <button id="loginBtn" type="button">Log in</button>
+        <button id="loginBtn" type="button" class="secondary">Log in</button>
       </div>
 
       <div id="accountInfo" hidden>
         <p id="accountEmail"></p>
-        <button id="logoutBtn" type="button">Log out</button>
+        <button id="logoutBtn" type="button" class="secondary">Log out</button>
       </div>
     </section>
 
     <section class="panel">
-      <h2>Place an order</h2>
+      <h2>Our services</h2>
+      <p class="muted">Choose a promotion or marketing service.</p>
 
       <label for="service">Choose a service</label>
       <select id="service">
         <option value="">Select a service</option>
-        <option>Instagram followers</option>
-        <option>Instagram likes</option>
-        <option>TikTok followers</option>
-        <option>TikTok likes</option>
-        <option>YouTube subscribers</option>
-        <option>YouTube views</option>
-        <option>Facebook page likes</option>
+
+        <optgroup label="Instagram">
+          <option>Instagram profile promotion</option>
+          <option>Instagram post advertising</option>
+          <option>Instagram Reels advertising</option>
+          <option>Instagram Story advertising</option>
+          <option>Instagram content marketing</option>
+        </optgroup>
+
+        <optgroup label="TikTok">
+          <option>TikTok profile promotion</option>
+          <option>TikTok video advertising</option>
+          <option>TikTok content marketing</option>
+          <option>TikTok campaign management</option>
+        </optgroup>
+
+        <optgroup label="YouTube">
+          <option>YouTube channel promotion</option>
+          <option>YouTube video advertising</option>
+          <option>YouTube Shorts promotion</option>
+          <option>YouTube content marketing</option>
+        </optgroup>
+
+        <optgroup label="Facebook">
+          <option>Facebook page promotion</option>
+          <option>Facebook post advertising</option>
+          <option>Facebook video advertising</option>
+          <option>Facebook content marketing</option>
+        </optgroup>
+
+        <optgroup label="Telegram">
+          <option>Telegram channel promotion</option>
+          <option>Telegram group promotion</option>
+          <option>Telegram post promotion</option>
+          <option>Telegram sponsored post campaign</option>
+        </optgroup>
+
+        <optgroup label="WhatsApp">
+          <option>WhatsApp Business setup</option>
+          <option>WhatsApp business profile setup</option>
+          <option>WhatsApp Channel promotion</option>
+          <option>WhatsApp marketing campaign management</option>
+        </optgroup>
+
+        <optgroup label="Spotify and Music">
+          <option>Spotify artist promotion</option>
+          <option>Music release promotion</option>
+          <option>Music playlist pitching campaign</option>
+          <option>Music social media campaign</option>
+        </optgroup>
       </select>
 
-      <label for="link">Profile or post link</label>
+      <label for="link">Profile, channel or post link</label>
       <input id="link" type="url" placeholder="https://..." autocomplete="url">
 
-      <label for="quantity">Quantity</label>
+      <label for="quantity">Quantity (if applicable)</label>
       <input id="quantity" type="number" min="1" placeholder="Enter quantity">
 
       <button id="orderBtn" type="button">Continue</button>
       <p id="message" role="status"></p>
     </section>
 
+    <section class="panel support">
+      <h2>Need help with your order?</h2>
+      <p>Contact our support team for payment confirmation, order assistance and enquiries.</p>
+
+      <a class="whatsapp" href="https://wa.me/256753312987?text=Hello%20Uganda%20Cheap%20SMM%2C%20I%20need%20assistance." target="_blank" rel="noopener noreferrer">
+        WhatsApp Support 1 · +256 753 312 987
+      </a>
+
+      <a class="whatsapp" href="https://wa.me/256777677701?text=Hello%20Uganda%20Cheap%20SMM%2C%20I%20need%20assistance." target="_blank" rel="noopener noreferrer">
+        WhatsApp Support 2 · +256 777 677 701
+      </a>
+    </section>
+
     <section class="notice">
-      <strong>Important:</strong> Orders, payments and delivery will be connected in upcoming development stages.
+      <strong>Important:</strong> Service availability, prices, order submission and payment confirmation will be connected to the ordering system. Promotion campaigns are subject to platform rules and provider availability.
     </section>
   </main>
 
-  <footer>© <span id="year"></span> Uganda Cheap SMM</footer>
+  <footer>© <span id="year"></span> Uganda Cheap SMM. All rights reserved.</footer>
   <script src="app.js"></script>
 </body>
 </html>
